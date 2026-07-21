@@ -1,15 +1,12 @@
 name: React App Build
 
 on:
-  push:
-    branches:
-      - main
   pull_request:
     branches:
       - main
 
 jobs:
-  build:
+  pr-build:
     runs-on: ubuntu-latest
 
     steps:
@@ -27,6 +24,3 @@ jobs:
 
       - name: Run Lint
         run: npm run lint
-
-      - name: Build the React app
-        run: npm run build
